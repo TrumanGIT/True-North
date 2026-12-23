@@ -26,7 +26,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/TrumanGIT/True-North/main/TrueNorth5.png",
       "readme": "https://www.nexusmods.com/skyrimspecialedition/mods/160623",
-      "download": "https://authored-files.wabbajack.org/TrueNorthV7.6.0.wabbajack_86ba2c5d-4469-4d44-a98e-3493f905c7ec",
+      "download": "https://authored-files.wabbajack.org/TrueNorthV7.7.0.wabbajack_831f8191-cf61-4234-93b6-c746f1110c70",
       "machineURL": "TrueNorth",
       "discordURL": "https://discord.gg/pWHJJg9wWW",
       "websiteURL": "https://www.nexusmods.com/skyrimspecialedition/mods/160623?tab=description",
@@ -38,17 +38,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "mGgGCihuoqI=",
-      "Size": 1466420896,
-      "NumberOfArchives": 1319,
-      "SizeOfArchives": 91237470216,
-      "NumberOfInstalledFiles": 244097,
-      "SizeOfInstalledFiles": 149633814953,
-      "TotalSize": 240871285169
+      "Hash": "1c3rE0KmSiw=",
+      "Size": 1466844227,
+      "NumberOfArchives": 1322,
+      "SizeOfArchives": 91168324319,
+      "NumberOfInstalledFiles": 244156,
+      "SizeOfInstalledFiles": 149782169683,
+      "TotalSize": 240950494002
     },
-    "version": "7.6.2",
+    "version": "7.7",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-18T22:26:40.4485975Z",
+    "dateUpdated": "2026-12-23T18:59:13.2952109Z",
     "repositoryName": ""
   }
 ]
